@@ -23,7 +23,7 @@ def walk(directory: Path, prefix: str = ""):
         last = index == len(entries) - 1
         lines.append(prefix + ("└── " if last else "├── ") + path.name
                      + ("/" if path.is_dir() else ""))
-        if path.is_dir():
+        if path.is_dir() and path.name != "lib":
             walk(path, prefix + ("    " if last else "│   "))
 
 
