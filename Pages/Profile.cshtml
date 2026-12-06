@@ -1,0 +1,31 @@
+@page
+@model wt_lab12_12auth_validation_ostashevskaya.Pages.ProfileModel
+@{
+    ViewData["Title"] = "Личный кабинет";
+}
+
+<div class="row justify-content-center">
+    <div class="col-12 col-lg-8 col-xl-7">
+        <div class="form-card p-4 p-md-5">
+            <span class="badge bg-success mb-3">Авторизован</span>
+            <h1 class="h3 fw-bold mb-3">Личный кабинет</h1>
+
+            <p class="mb-4">
+                Пользователь: <strong>@Model.UserLogin</strong>
+            </p>
+
+            <dl class="row mb-4">
+                <dt class="col-sm-4">Статус</dt>
+                <dd class="col-sm-8">Вход выполнен</dd>
+                <dt class="col-sm-4">Доступ</dt>
+                <dd class="col-sm-8">Защищённая страница /Profile</dd>
+            </dl>
+
+            <form method="post">
+                <button type="submit" class="btn btn-outline-danger fw-semibold">
+                    Выйти
+                </button>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,4 @@
+8.0.428
+Entity Framework Core .NET Command-line Tools
+8.0.11
+psql (PostgreSQL) 16.16 (Debian 16.16-1.pgdg13+1)

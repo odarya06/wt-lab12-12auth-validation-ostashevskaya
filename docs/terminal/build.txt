@@ -1,0 +1,9 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  wt-lab12-12auth-validation-ostashevskaya -> /Users/dariaostashevskay/Desktop/wt/wt-lab12-12auth-validation-ostashevskaya/bin/Debug/net8.0/wt-lab12-12auth-validation-ostashevskaya.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.13

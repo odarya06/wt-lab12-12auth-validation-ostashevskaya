@@ -1,0 +1,18 @@
+=== Сценарий 5. Успешный вход ===
+HTTP 302, Location: /Products
+
+=== GET /Profile после входа ===
+HTTP 200
+  OK   student
+  OK   Личный кабинет
+
+=== Сценарий 6. Выход ===
+HTTP 302, Location: /Login
+
+=== GET /Profile после выхода ===
+HTTP 302, Location: /Login
+
+=== GET /Profile без авторизации ===
+HTTP 302, Location: /Login
+
+ИТОГ: все ключевые проверки пройдены
