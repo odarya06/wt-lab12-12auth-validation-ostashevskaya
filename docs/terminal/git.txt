@@ -2,4 +2,6 @@ $ git remote -v
 origin	https://github.com/odarya06/wt-lab12-12auth-validation-ostashevskaya.git (fetch)
 origin	https://github.com/odarya06/wt-lab12-12auth-validation-ostashevskaya.git (push)
 $ git log --oneline
+74b905a Обновлён отчёт WT-12: сценарии и вёрстка рисунков
+c300320 Добавлен отчёт и материалы проверки WT-12
 b07fe31 Добавлены авторизация, сессия и валидация WT-12
